@@ -1,0 +1,68 @@
+{"question": "What detection score threshold does BYTE use by default?", "lang": "en", "source": "bytetrack", "evidence": ["default detection score threshold τ is 0.6"], "answer": ["0\\.6"]}
+{"question": "For how many frames does ByteTrack keep a lost tracklet?", "lang": "en", "source": "bytetrack", "evidence": ["we keep it for 30 frames"], "answer": ["\\b30\\b"]}
+{"question": "Below which IoU is a match rejected in ByteTrack's linear assignment step?", "lang": "en", "source": "bytetrack", "evidence": ["smaller than 0.2, the matching will be rejected"], "answer": ["0\\.2\\b"]}
+{"question": "Which detector and backbone does ByteTrack use?", "lang": "en", "source": "bytetrack", "evidence": ["the detector is YOLOX [24] with YOLOX-X as the backbone"], "answer": ["yolox"]}
+{"question": "How many epochs was ByteTrack trained for on BDD100K?", "lang": "en", "source": "bytetrack", "evidence": ["only train 50 epochs"], "answer": ["\\b50\\b"]}
+{"question": "What MOTA does ByteTrack reach on the MOT17 test set?", "lang": "en", "source": "bytetrack", "evidence": ["80.3 MOTA"], "answer": ["80\\.3"]}
+{"question": "What does the tracker do with low score detection boxes instead of throwing them away?", "lang": "en", "source": "bytetrack", "evidence": ["utilize their similarities with tracklets to recover true objects"], "answer": ["similar|recover|associat"]}
+{"question": "What is the Mahalanobis gating threshold for the four dimensional measurement space?", "lang": "en", "source": "deepsort", "evidence": ["9.4877"], "answer": ["9\\.4877"]}
+{"question": "How many appearance descriptors are kept in the gallery of each track?", "lang": "en", "source": "deepsort", "evidence": ["Lk = 100 associated appearance descriptors"], "answer": ["\\b100\\b"]}
+{"question": "How many parameters does the Deep SORT appearance network have?", "lang": "en", "source": "deepsort", "evidence": ["2,800,864 parameters"], "answer": ["2[,.]?800[,.]?864|2\\.8 million"]}
+{"question": "By how much does Deep SORT reduce identity switches?", "lang": "en", "source": "deepsort", "evidence": ["reduce the number of identity switches by 45%"], "answer": ["45"]}
+{"question": "During how many initial frames is a new track considered tentative?", "lang": "en", "source": "deepsort", "evidence": ["tentative during their first three frames"], "answer": ["three|3"]}
+{"question": "Why does Deep SORT use a matching cascade instead of a global assignment?", "lang": "en", "source": "deepsort", "evidence": ["gives priority to more frequently seen objects", "favors larger uncertainty"], "answer": ["priorit|uncertain|frequent"]}
+{"question": "At what frequency does the Deep SORT implementation run?", "lang": "en", "source": "deepsort", "evidence": ["runs at approximately 20 Hz"], "answer": ["\\b20\\b"]}
+{"question": "Which GPU was used to time a forward pass of 32 bounding boxes?", "lang": "en", "source": "deepsort", "evidence": ["GeForce GTX 1050"], "answer": ["1050"]}
+{"question": "How many parameters does the TinyViT encoder used in MobileSAM have?", "lang": "en", "source": "mobile_sam", "evidence": ["TinyViT (with 5M parameters)", "632M 5.78M"], "answer": ["\\b5(\\.78)? ?m"]}
+{"question": "How long does MobileSAM take per image on a single GPU?", "lang": "en", "source": "mobile_sam", "evidence": ["runs around 10ms per image", "runs around 12ms per image"], "answer": ["1[02] ?ms"]}
+{"question": "What loss does decoupled distillation use on the image embedding?", "lang": "en", "source": "mobile_sam", "evidence": ["simple MSE loss"], "answer": ["mse|mean squared"]}
+{"question": "What mIoU do coupled and decoupled distillation reach?", "lang": "en", "source": "mobile_sam", "evidence": ["mIoU of 0.75 vs 0.72", "MIoU 0.72 0.75"], "answer": ["0\\.75", "0\\.72"]}
+{"question": "How many GPUs and iterations were needed for decoupled distillation of SAM with ViT-B?", "lang": "en", "source": "mobile_sam", "evidence": ["2 GPUs (two samples per GPU", "Training GPUs 128 2"], "answer": ["\\b2\\b|two", "55 ?k"]}
+{"question": "How much faster and smaller is MobileSAM than FastSAM?", "lang": "en", "source": "mobile_sam", "evidence": ["5 times faster than the concurrent FastSAM", "5 times faster and 7 times smaller", "4 times faster and 7 times smaller", "4 times faster than FastSAM"], "answer": ["[45]|four|five", "7|seven"]}
+{"question": "How many parameters does PerSAM-F fine-tune and how long does it take?", "lang": "en", "source": "persam", "evidence": ["tunes 2 parameters within 10 seconds", "fine-tune 2 parameters within 10 seconds", "2 parameters and 10 seconds", "2 parameters in 10 seconds"], "answer": ["\\b2\\b|two", "\\b10\\b"]}
+{"question": "How are the learnable mask weights w1 and w2 initialized in PerSAM-F?", "lang": "en", "source": "persam", "evidence": ["both initialized as 1/3"], "answer": ["1/3"]}
+{"question": "How is PerSAM used to improve DreamBooth?", "lang": "en", "source": "persam", "evidence": ["only supervise DreamBooth by the foreground area", "decouple the target objects from the background"], "answer": ["background|foreground|segment"]}
+{"question": "Why does PerSAM apply a cascaded post-refinement to the first mask?", "lang": "en", "source": "persam", "evidence": ["rough edges and isolated background noises"], "answer": ["edge|noise"]}
+{"question": "What is target-semantic prompting in PerSAM?", "lang": "en", "source": "persam", "evidence": ["element-wisely add TR to all the input tokens", "high-level target visual cues"], "answer": ["embedding|token|semantic"]}
+{"question": "What are the three stages of the SAM data engine?", "lang": "en", "source": "sam", "evidence": ["three stages: assisted-manual, semi-automatic, and fully automatic"], "answer": ["assisted", "semi", "fully"]}
+{"question": "How many images and masks does SA-1B contain?", "lang": "en", "source": "sam", "evidence": ["1B masks on 11M", "11M images and 1.1B", "consists of 11M diverse", "1B masks and 11M images", "11M images 1129M"], "answer": ["11 ?m", "1(\\.1)? ?b"]}
+{"question": "How is SAM's image encoder pre-trained?", "lang": "en", "source": "sam", "evidence": ["MAE [47] pre-trained Vision Transformer"], "answer": ["mae|masked auto"]}
+{"question": "Which losses supervise mask prediction in SAM?", "lang": "en", "source": "sam", "evidence": ["linear combination of focal loss [65] and dice loss"], "answer": ["focal", "dice"]}
+{"question": "How does SAM deal with an ambiguous prompt such as a point on a shirt?", "lang": "en", "source": "sam", "evidence": ["predict multiple masks for a single prompt", "predict multiple output masks for a single prompt"], "answer": ["multiple|several|three"]}
+{"question": "How fast do the prompt encoder and mask decoder run in a web browser?", "lang": "en", "source": "sam", "evidence": ["50ms in a web browser", "in a web browser, on CPU, in"], "answer": ["50 ?ms|50 milli"]}
+{"question": "How did annotation time per mask change during the assisted-manual stage?", "lang": "en", "source": "sam", "evidence": ["decreased from 34 to 14 seconds"], "answer": ["34", "14"]}
+{"question": "How many times more masks per image than Open Images does the released dataset have?", "lang": "en", "source": "sam", "evidence": ["36× more masks per image than Open Images"], "answer": ["36"]}
+{"question": "In how many Chinese cities was VisDrone captured?", "lang": "en", "source": "visdrone", "evidence": ["14 different cities", "14 different cites"], "answer": ["\\b14\\b"]}
+{"question": "How many video clips, frames and static images are in VisDrone?", "lang": "en", "source": "visdrone", "evidence": ["263 video clips with 179, 264 frames"], "answer": ["263", "179[, ]*264", "10[, ]*209"]}
+{"question": "How many object categories are annotated for the drone detection task?", "lang": "en", "source": "visdrone", "evidence": ["select 10 categories of objects", "10 categories of objects of frequent interests"], "answer": ["\\b10\\b|ten\\b"]}
+{"question": "What occlusion ratio counts as heavy occlusion?", "lang": "en", "source": "visdrone", "evidence": ["heavy occlusion (δ"], "answer": ["50"]}
+{"question": "When is an instance skipped in evaluation because of truncation?", "lang": "en", "source": "visdrone", "evidence": ["truncation ratio is larger than 50%"], "answer": ["50"]}
+{"question": "What are the maximal resolutions of the drone video clips and static images?", "lang": "en", "source": "visdrone", "evidence": ["3840 × 2160 and 2000 × 1500"], "answer": ["3840", "2000"]}
+{"question": "What AP and FPS does YOLO-World achieve on LVIS?", "lang": "en", "source": "yolo_world", "evidence": ["35.4 AP with 52.0 FPS"], "answer": ["35\\.4", "52"]}
+{"question": "Which text encoder does YOLO-World use?", "lang": "en", "source": "yolo_world", "evidence": ["pre-trained CLIP [39] text encoder", "text encoder pre-trained by CLIP"], "answer": ["clip"]}
+{"question": "What is the prompt-then-detect paradigm?", "lang": "en", "source": "yolo_world", "evidence": ["encodes the prompts of a user to build an offline vocabulary", "prompts will be encoded into an offline vocabulary", "prompt-then-detect strategy with an offline vocabulary"], "answer": ["offline|vocabulary|encode"]}
+{"question": "For how many epochs and on how many GPUs was YOLO-World pre-trained?", "lang": "en", "source": "yolo_world", "evidence": ["100 epochs on on 32 NVIDIA V100"], "answer": ["100", "32"]}
+{"question": "How many CC3M images were pseudo labeled, and with how many annotations?", "lang": "en", "source": "yolo_world", "evidence": ["246k images from CC3M"], "answer": ["246", "821"]}
+{"question": "How are noun phrases extracted from captions for pseudo labeling?", "lang": "en", "source": "yolo_world", "evidence": ["n-gram algorithm to extract noun phrases"], "answer": ["n-gram"]}
+{"question": "What learning rate does SAM 2 use for video training?", "lang": "en", "source": null}
+{"question": "How does ByteTrack perform on the KITTI pedestrian benchmark?", "lang": "en", "source": null}
+{"question": "What is the power consumption of MobileSAM on a Jetson Orin Nano?", "lang": "en", "source": null}
+{"question": "How many parameters does YOLOv8 nano have?", "lang": "en", "source": null}
+{"question": "Which tokenizer does GPT-4 use?", "lang": "en", "source": null}
+{"question": "What accuracy does Deep SORT reach on ImageNet?", "lang": "en", "source": null}
+{"question": "How much did it cost in dollars to annotate VisDrone?", "lang": "en", "source": null}
+{"question": "What is the capital of France?", "lang": "en", "source": null}
+{"question": "BYTE varsayılan olarak hangi tespit skoru eşiğini kullanır?", "lang": "tr", "source": "bytetrack", "evidence": ["default detection score threshold τ is 0.6"], "answer": ["0\\.6"]}
+{"question": "ByteTrack kaybolan bir izi kaç kare boyunca saklar?", "lang": "tr", "source": "bytetrack", "evidence": ["we keep it for 30 frames"], "answer": ["\\b30\\b"]}
+{"question": "ByteTrack MOT17 test kümesinde kaç MOTA elde eder?", "lang": "tr", "source": "bytetrack", "evidence": ["80.3 MOTA"], "answer": ["80\\.3"]}
+{"question": "Dört boyutlu ölçüm uzayı için Mahalanobis eşiği nedir?", "lang": "tr", "source": "deepsort", "evidence": ["9.4877"], "answer": ["9\\.4877"]}
+{"question": "Deep SORT görünüm ağının kaç parametresi vardır?", "lang": "tr", "source": "deepsort", "evidence": ["2,800,864 parameters"], "answer": ["2[,.]?800[,.]?864|2\\.8 million"]}
+{"question": "MobileSAM tek GPU üzerinde görüntü başına ne kadar sürer?", "lang": "tr", "source": "mobile_sam", "evidence": ["runs around 10ms per image", "runs around 12ms per image"], "answer": ["1[02] ?ms"]}
+{"question": "MobileSAM, FastSAM'den ne kadar hızlı ve küçüktür?", "lang": "tr", "source": "mobile_sam", "evidence": ["5 times faster than the concurrent FastSAM", "5 times faster and 7 times smaller", "4 times faster and 7 times smaller", "4 times faster than FastSAM"], "answer": ["[45]|four|five", "7|seven"]}
+{"question": "PerSAM-F kaç parametre ayarlar ve bu ne kadar sürer?", "lang": "tr", "source": "persam", "evidence": ["tunes 2 parameters within 10 seconds", "fine-tune 2 parameters within 10 seconds", "2 parameters and 10 seconds", "2 parameters in 10 seconds"], "answer": ["\\b2\\b|two", "\\b10\\b"]}
+{"question": "SAM veri motorunun üç aşaması nelerdir?", "lang": "tr", "source": "sam", "evidence": ["three stages: assisted-manual, semi-automatic, and fully automatic"], "answer": ["assisted", "semi", "fully"]}
+{"question": "SA-1B veri kümesinde kaç görüntü ve maske vardır?", "lang": "tr", "source": "sam", "evidence": ["1B masks on 11M", "11M images and 1.1B", "consists of 11M diverse", "1B masks and 11M images", "11M images 1129M"], "answer": ["11 ?m", "1(\\.1)? ?b"]}
+{"question": "VisDrone Çin'de kaç şehirde çekilmiştir?", "lang": "tr", "source": "visdrone", "evidence": ["14 different cities", "14 different cites"], "answer": ["\\b14\\b"]}
+{"question": "Kesilme oranı nedeniyle bir nesne ne zaman değerlendirmeye alınmaz?", "lang": "tr", "source": "visdrone", "evidence": ["truncation ratio is larger than 50%"], "answer": ["50"]}
+{"question": "YOLO-World LVIS üzerinde hangi AP ve FPS değerlerine ulaşır?", "lang": "tr", "source": "yolo_world", "evidence": ["35.4 AP with 52.0 FPS"], "answer": ["35\\.4", "52"]}
+{"question": "Prompt-then-detect yaklaşımı nedir?", "lang": "tr", "source": "yolo_world", "evidence": ["encodes the prompts of a user to build an offline vocabulary", "prompts will be encoded into an offline vocabulary", "prompt-then-detect strategy with an offline vocabulary"], "answer": ["offline|vocabulary|encode"]}
